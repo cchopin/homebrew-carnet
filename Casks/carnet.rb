@@ -1,6 +1,6 @@
 cask "carnet" do
-  version "0.8.0"
-  sha256 "924c952303cd22000ab1e93887c87b4a9788df130ac2e0ca529a12663a0a765e"
+  version "0.9.0"
+  sha256 "595f9b0145785deca85bdbe0f3a1b23d13f262f888bf5bbdf19ef5c9fdec6161"
 
   url "https://github.com/cchopin/carnet/releases/download/v#{version}/Carnet-#{version}-macos-arm64.zip",
       verified: "github.com/cchopin/carnet/"
